@@ -17,10 +17,10 @@ This project analyzes manufacturing data to track production quantity, rejection
 
 ## Dashboards
 
-### Power BI Dashboard
+### Excel Dashboard
 ![Power BI Dashboard](Dashboard1.png)
 
-### Excel Dashboard
+### Power BI Dashboard
 ![Excel Dashboard](Dashboard2.png)
 
 ## Files in This Repository
